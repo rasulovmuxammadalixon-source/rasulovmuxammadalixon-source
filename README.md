@@ -1,7 +1,7 @@
 <p align="center">
   <img
     src="./banner.png"
-    width="100%"
+    width="120%"
     alt="Muhammadalikhon Rasulov"
   />
 </p>
